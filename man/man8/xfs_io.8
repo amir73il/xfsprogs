@@ -947,12 +947,16 @@ direct access persistent memory (XFS_XFLAG_DAX)
 copy on write extent hint (XFS_XFLAG_COWEXTSIZE)
 
 .TP
+.B F
+case-insensitive lookups in this directory (FS_XFLAG_CASEFOLD)
+
+.TP
 .B X
 has extended attributes (XFS_XFLAG_HASATTR)
 .RE
 
 .TP
-.BR chattr " [ " \-R " | " \-D " ] [ " + / \-riasAdtPneEfSxC " ]"
+.BR chattr " [ " \-R " | " \-D " ] [ " + / \-riasAdtPneEfSxCF " ]"
 Change extended inode flags on the currently open file. The
 .B \-R
 and
